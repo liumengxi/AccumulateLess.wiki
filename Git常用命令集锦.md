@@ -26,6 +26,7 @@
            _-track 创建与远程分支相关联的本地跟踪分支_
 `如:git branch -r  查看当前git仓库所有分支`
    `git branch -track init_local my_GitHub_branch 创建本地git目录init_local并关联my_GitHub_branch分支，关联后，就可以在本地分支上进行代码版本控制。`
+    `git branch -分支名称 创建一个分支`
 
 ### git checkout
 切换分支
