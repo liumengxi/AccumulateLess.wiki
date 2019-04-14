@@ -32,7 +32,7 @@
 
 `RUN source /etc/profile`
 
-`#  设置对外端口为 8089`
+`#  设置对外端口为 7010`
 
 `EXPOSE 7010`
 
@@ -46,13 +46,13 @@
 
 ## * 构建docker镜像
 
-### docker build -t dockertest .  
+### docker build -t hellworld .  
 
-此命令最后有一个点，表示使用当前上下文的dockerfile文件 -t:给镜像取名为dockertest
+此命令最后有一个点，表示使用当前上下文的dockerfile文件 -t:给镜像取名为helloworld
 
 ## * 启动docker镜像
 
-### docker run -d -p 7010:7010 --name dockertest dockertest
+### docker run -d -p 7010:7010 --name dockertest helloworld
 
 -d 后台运行
 
@@ -60,4 +60,16 @@
 
 --name dockertest 给容器取名为 dockertest （取名参数前面是两短横线）
 
+hellworld 引用镜像名称
 
+## * 进入docker镜像
+
+### docker exec -it hellworld bash
+
+以命令行进入docker容器，hellworld为容器名称
+
+## * docker镜像打包
+
+### docker save -o helloworld.tar.gz helloworld
+
+save命令保存一个或多个镜像到tar归档文件，helloworld.tar.gz打包后的名称， helloworld为引用镜像
