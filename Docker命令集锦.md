@@ -77,6 +77,10 @@ exec -t:--tty                       Allocate a pseudo-TTY(分配一个 冒充的
 
 docker镜像导出，tar镜像可以进行拷贝
 
+### docker load -i helloworld.tar.gz
+
+docker镜像下载
+
 
 
 
